@@ -1,0 +1,18 @@
+# Raw Mendeley Data files (excluded due to size; see README for DOI)
+applicationInformation.csv
+applicationGenres.csv
+applicationPublishers.csv
+PriceHistory/
+PlayerCountHistoryPart1/
+PlayerCountHistoryPart2/
+
+# RStudio / R session artifacts
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# OS clutter
+.DS_Store
+Thumbs.db
