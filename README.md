@@ -3,7 +3,7 @@
 **Author:** Swastik Pandey (BSc Economics & Statistics, CHRIST University, Pune Lavasa Campus)  
 **Advisor:** Dr. Ramesh Gangavath, Assistant Professor, Department of Statistics and Data Science  
 **Interactive Dashboard:** [Launch Live Shiny Explorer](https://pandeyswastik.shinyapps.io/steam-discount-elasticity/)  
-**Full Report:** [Download Empirical Report (PDF)](report/Swastik%20Pandey_CIA%203%20Mini%20Data%20Analytics%20Project%20-%20Steam%20Discount%20Elasticity%20and%20Player%20Retention%20Dynamics.pdf)
+**Full Report:** [Download Empirical Report (PDF)](report/Swastik_Pandey_Steam_Discount_Elasticity_Report.pdf)
 
 ---
 
